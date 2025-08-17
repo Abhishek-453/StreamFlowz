@@ -1,0 +1,110 @@
+.main-img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  border-radius: 7px;
+}
+
+.main-cover {
+  width: 400px;
+  padding: 20px 0px 35px 40px;
+  position: relative;
+}
+
+.main-cover h1,
+.main-cover h3,
+.main-cover h5 {
+  width: 200px;
+  margin-left: 200px;
+  display: flex;
+  text-decoration: none;
+}
+
+.play-all {
+  display: block;
+  position: absolute;
+  top: 150px;
+  left: 235px;
+  width: 100px;
+  height: 20px;
+}
+
+.play-video {
+  position: absolute;
+  top: 150px;
+  left: 400px;
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 10px;
+  color: white;
+  width: 100px;
+  height: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+.play-audio {
+  position: absolute;
+  top: 250px;
+  left: 235px;
+}
+
+audio {
+  width: 500px;
+}
+
+.lyrics {
+  position: absolute;
+  top: 350px;
+  left: 40px;
+  width: 800px;
+}
+
+.lyrics h2 {
+  color: rgb(231, 231, 160);
+}
+
+.lyrics p {
+  color: white;
+  font-size: 14px;
+}
+
+/* -------------------------
+   MOBILE RESPONSIVE DESIGN
+-------------------------- */
+@media (max-width: 768px) {
+  .main-cover {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .main-cover h1,
+  .main-cover h3,
+  .main-cover h5 {
+    margin-left: 0;
+    text-align: center;
+    width: 100%;
+    display: block;
+  }
+
+  .play-all,
+  .play-video,
+  .play-audio {
+    position: static;
+    margin: 10px auto;
+    display: block;
+    text-align: center;
+  }
+
+  audio {
+    width: 100%;
+  }
+
+  .lyrics {
+    position: static;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+  }
+}
